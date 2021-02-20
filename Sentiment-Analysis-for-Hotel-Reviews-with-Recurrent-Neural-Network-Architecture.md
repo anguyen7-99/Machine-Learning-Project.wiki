@@ -1,0 +1,1 @@
+https://www.researchgate.net/profile/Volkan-Temizkan/publication/340492830_Sentiment_Analysis_for_Hotel_Reviews_with_Recurrent_Neural_Network_Architecture/links/5e8ceda64585150839c7844d/Sentiment-Analysis-for-Hotel-Reviews-with-Recurrent-Neural-Network-Architecture.pdf
